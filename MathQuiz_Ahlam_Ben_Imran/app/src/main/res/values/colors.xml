@@ -1,0 +1,21 @@
+<resources>
+    <!-- Couleurs principales -->
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent_color">#FF5722</color>
+
+    <!-- Couleurs de fond -->
+    <color name="background_light">#F5F5F5</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Couleurs des boutons -->
+    <color name="btn_addition">#4CAF50</color>
+    <color name="btn_soustraction">#FF9800</color>
+    <color name="btn_multiplication">#9C27B0</color>
+    <color name="btn_generer">#2196F3</color>
+
+    <!-- Couleurs du texte -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFF</color>
+</resources>

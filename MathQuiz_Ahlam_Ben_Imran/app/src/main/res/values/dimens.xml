@@ -1,0 +1,20 @@
+<resources>
+    <!-- Tailles de texte -->
+    <dimen name="titre_size">28sp</dimen>
+    <dimen name="nombre_size">48sp</dimen>
+    <dimen name="bouton_text_size">24sp</dimen>
+    <dimen name="resultat_size">20sp</dimen>
+
+    <!-- Marges et paddings -->
+    <dimen name="margin_standard">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="padding_standard">16dp</dimen>
+    <dimen name="padding_button">12dp</dimen>
+
+    <!-- Tailles de boutons -->
+    <dimen name="button_height">60dp</dimen>
+    <dimen name="button_width">80dp</dimen>
+
+    <!-- Coins arrondis -->
+    <dimen name="corner_radius">12dp</dimen>
+</resources>

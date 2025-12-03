@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/padding_standard"
+    android:background="@color/background_light"
+    android:gravity="center_horizontal">
+
+    <!-- Titre de l'application -->
+    <TextView
+        android:id="@+id/titre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/titre_principal"
+        android:textSize="@dimen/titre_size"
+        android:textColor="@color/primary_color"
+        android:textStyle="bold"
+        android:layout_marginTop="@dimen/margin_large"
+        android:layout_marginBottom="@dimen/margin_large" />
+
+    <!-- Zone d'affichage des nombres -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/margin_large"
+        android:layout_marginBottom="@dimen/margin_large"
+        android:gravity="center">
+
+        <!-- Premier nombre -->
+        <TextView
+            android:id="@+id/nombre1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nombre_initial"
+            android:textSize="@dimen/nombre_size"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:background="@color/white"
+            android:padding="@dimen/padding_standard"
+            android:layout_marginEnd="@dimen/margin_standard" />
+
+        <!-- Deuxième nombre -->
+        <TextView
+            android:id="@+id/nombre2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nombre_initial"
+            android:textSize="@dimen/nombre_size"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:background="@color/white"
+            android:padding="@dimen/padding_standard" />
+    </LinearLayout>
+
+    <!-- Boutons d'opérations -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="@dimen/margin_large"
+        android:layout_marginBottom="@dimen/margin_large">
+
+        <!-- Bouton Addition -->
+        <Button
+            android:id="@+id/btnAddition"
+            android:layout_width="@dimen/button_width"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/btn_addition"
+            android:textSize="@dimen/bouton_text_size"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/btn_addition"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Bouton Soustraction -->
+        <Button
+            android:id="@+id/btnSoustraction"
+            android:layout_width="@dimen/button_width"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/btn_soustraction"
+            android:textSize="@dimen/bouton_text_size"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/btn_soustraction"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Bouton Multiplication -->
+        <Button
+            android:id="@+id/btnMultiplication"
+            android:layout_width="@dimen/button_width"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/btn_multiplication"
+            android:textSize="@dimen/bouton_text_size"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/btn_multiplication" />
+    </LinearLayout>
+
+    <!-- Zone d'affichage du résultat -->
+    <TextView
+        android:id="@+id/resultat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/resultat_initial"
+        android:textSize="@dimen/resultat_size"
+        android:textColor="@color/accent_color"
+        android:textStyle="bold"
+        android:background="@color/white"
+        android:padding="@dimen/padding_standard"
+        android:layout_marginTop="@dimen/margin_large"
+        android:layout_marginBottom="@dimen/margin_large"
+        android:elevation="4dp" />
+
+    <!-- Bouton Générer -->
+    <Button
+        android:id="@+id/btnGenerer"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/button_height"
+        android:text="@string/btn_generer"
+        android:textSize="@dimen/bouton_text_size"
+        android:textColor="@color/text_white"
+        android:backgroundTint="@color/btn_generer"
+        android:paddingStart="@dimen/padding_standard"
+        android:paddingEnd="@dimen/padding_standard"
+        android:layout_marginTop="@dimen/margin_large" />
+
+</LinearLayout>

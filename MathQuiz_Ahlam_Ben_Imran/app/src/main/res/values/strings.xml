@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MathQuiz</string>
+    <string name="titre_principal">Quiz Mathématiques</string>
+    <string name="btn_addition">+</string>
+    <string name="btn_soustraction">−</string>
+    <string name="btn_multiplication">×</string>
+    <string name="btn_generer">Générer</string>
+    <string name="resultat_label">Résultat : </string>
+    <string name="resultat_initial">Choisissez une opération</string>
+    <string name="nombre_initial">000</string>
+</resources>
