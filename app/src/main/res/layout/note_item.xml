@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="?android:attr/selectableItemBackground">
+
+    <!-- Barre de couleur selon la priorité -->
+    <View
+        android:id="@+id/priorityBar"
+        android:layout_width="6dp"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="12dp"
+        android:background="#4CAF50" />
+
+    <!-- Contenu de la note -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Nom de la note -->
+        <TextView
+            android:id="@+id/noteNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Titre de la note"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <!-- Date -->
+        <TextView
+            android:id="@+id/noteDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="01/01/2024"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginTop="4dp" />
+
+        <!-- Priorité -->
+        <TextView
+            android:id="@+id/notePriorite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Haute"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:background="#FF5252"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:layout_marginTop="6dp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Icône de flèche -->
+    <ImageView
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="center_vertical"
+        android:src="@android:drawable/ic_menu_more"
+        android:contentDescription="Voir détails" />
+
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Chemin pour les fichiers externes -->
+    <external-path
+        name="external_files"
+        path="." />
+
+    <!-- Chemin pour les photos de l'application -->
+    <external-files-path
+        name="my_images"
+        path="Pictures" />
+
+    <!-- Chemin pour le cache -->
+    <cache-path
+        name="cache"
+        path="." />
+</paths>

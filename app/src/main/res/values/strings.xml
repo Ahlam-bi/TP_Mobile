@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">MyNotes</string>
+
+    <!-- Activité Liste -->
+    <string name="title_liste">Mes Notes</string>
+    <string name="empty_list">Aucune note.\nAppuyez sur + pour ajouter</string>
+    <string name="add_note">Ajouter une note</string>
+
+    <!-- Activité Ajout -->
+    <string name="nouvelle_note">Nouvelle Note</string>
+    <string name="titre_label">Titre *</string>
+    <string name="description_label">Description *</string>
+    <string name="date_label">Date *</string>
+    <string name="priorite_label">Priorité *</string>
+    <string name="hint_titre">Entrez le titre de la note</string>
+    <string name="hint_description">Entrez la description</string>
+    <string name="hint_date">JJ/MM/AAAA</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="btn_annuler">Annuler</string>
+    <string name="btn_ajouter_photo">📷 Ajouter une photo</string>
+
+    <!-- Activité Détails -->
+    <string name="details_titre">Détails de la Note</string>
+    <string name="btn_retour">← Retour</string>
+
+    <!-- Activité Photo -->
+    <string name="photo_titre">Ajouter une Photo</string>
+    <string name="btn_prendre_photo">📷 Prendre une photo</string>
+    <string name="btn_galerie">🖼️ Choisir de la galerie</string>
+    <string name="btn_valider">Valider</string>
+    <string name="photo_placeholder">Aucune photo sélectionnée</string>
+
+    <!-- Messages Toast -->
+    <string name="toast_titre_vide">Veuillez entrer un titre</string>
+    <string name="toast_description_vide">Veuillez entrer une description</string>
+    <string name="toast_date_vide">Veuillez sélectionner une date</string>
+    <string name="toast_note_enregistree">Note enregistrée avec succès</string>
+    <string name="toast_photo_ajoutee">Photo ajoutée</string>
+    <string name="toast_erreur_fichier">Erreur lors de la création du fichier</string>
+    <string name="toast_aucune_camera">Aucune application caméra trouvée</string>
+    <string name="toast_permission_refusee">Permission caméra refusée</string>
+
+    <!-- Priorités -->
+    <string-array name="priorites">
+        <item>Basse</item>
+        <item>Moyenne</item>
+        <item>Haute</item>
+    </string-array>
+</resources>
